@@ -1,0 +1,464 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EcoLeaders — школьное экологическое сообщество">
+    <title>EcoLeaders | Экологическое сообщество</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="header" id="header">
+
+    <a href="#home" class="logo">🌱 EcoLeaders</a>
+
+    <nav class="navbar" id="navbar">
+        <a href="#home" data-i18n="home">Главная</a>
+        <a href="#about" data-i18n="about">О нас</a>
+        <a href="#projects" data-i18n="projects">Проекты</a>
+        <a href="#join" data-i18n="join">Участие</a>
+    </nav>
+
+    <div class="header-controls">
+
+        <!-- LANGUAGE -->
+
+        <div class="language-box">
+            <span>🌐</span>
+            <select id="languageSelect" aria-label="Language">
+                <option value="ru">RU</option>
+                <option value="en">EN</option>
+                <option value="uz">UZ</option>
+            </select>
+        </div>
+
+        <!-- THEME -->
+
+        <button class="theme-btn" id="themeToggle" type="button"
+                aria-label="Сменить тему">
+
+            <svg class="theme-svg" viewBox="0 0 24 24"
+                 width="22" height="22" fill="none"
+                 stroke="currentColor" stroke-width="2"
+                 stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="4"/>
+                <path d="M12 2v2 M12 20v2
+                M4.93 4.93l1.42 1.42
+                M17.65 17.65l1.42 1.42
+                M2 12h2 M20 12h2
+                M4.93 19.07l1.42-1.42
+                M17.65 6.35l1.42-1.42"/>
+            </svg>
+
+        </button>
+
+        <!-- PROFILE -->
+
+        <div class="profile">
+
+            <button class="avatar" id="avatarBtn" type="button">
+                EL
+            </button>
+
+            <div class="profile-menu" id="profileMenu">
+
+                <div class="profile-info">
+
+                    <div class="avatar large">EL</div>
+
+                    <div>
+                        <h3>Eco Leader</h3>
+                        <p data-i18n="member">Эко-активист</p>
+                    </div>
+
+                </div>
+
+                <hr>
+
+                <a href="#about" data-i18n="myProfile">👤 Мой профиль</a>
+                <a href="#projects" data-i18n="myProjects">🌿 Мои проекты</a>
+
+                <a href="#" id="openSettings">
+                    ⚙ Настройки
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- MOBILE MENU -->
+
+        <button class="menu-btn" id="menuBtn" type="button">
+            ☰
+        </button>
+
+    </div>
+
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <h1 data-i18n="heroTitle">
+            Будь лидером экологических изменений!
+        </h1>
+
+        <p data-i18n="heroText">
+            Мы объединяем людей, которые заботятся о природе,
+            защищают окружающую среду и создают зелёное будущее.
+            Вместе мы можем изменить мир!
+        </p>
+
+        <a href="#join" class="btn" data-i18n="heroButton">
+            Стать эко-лидером
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section id="about">
+
+    <h2 class="section-title" data-i18n="aboutTitle">
+        🌍 О нашей организации
+    </h2>
+
+    <div class="about">
+
+        <p data-i18n="aboutText">
+            «ЭкоЛидеры» — это сообщество молодых лидеров,
+            экологических активистов и волонтёров.
+
+            Наша миссия — формировать экологическую культуру,
+            развивать экологическое образование и вдохновлять
+            людей заботиться о нашей планете.
+
+            Школьный лидер экологии — Хакимов Азамат Муродович.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- LEADER -->
+
+<section class="leader-section">
+
+    <h2 class="section-title" data-i18n="leaderTitle">
+        🌿 Лидер экологии школы
+    </h2>
+
+    <div class="leader-card">
+
+        <div class="leader-avatar">AM</div>
+
+        <h2>Хакимов Азамат Муродович</h2>
+
+        <p data-i18n="leaderRole">
+            Школьный лидер экологии
+        </p>
+
+        <span>EcoLeaders</span>
+
+    </div>
+
+</section>
+
+
+<!-- STATISTICS -->
+
+<section class="stats">
+
+    <div class="stat">
+        <h2>500+</h2>
+        <p data-i18n="volunteers">Эко-волонтёров</p>
+    </div>
+
+    <div class="stat">
+        <h2>25+</h2>
+        <p data-i18n="ecoProjects">Экологических проектов</p>
+    </div>
+
+    <div class="stat">
+        <h2>1000+</h2>
+        <p data-i18n="trees">Посаженных деревьев</p>
+    </div>
+
+</section>
+
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+    <h2 class="section-title" data-i18n="projectsTitle">
+        🌿 Наши проекты
+    </h2>
+
+    <div class="projects">
+
+        <div class="card">
+
+            <img
+                src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=800"
+                alt="Посадка деревьев"
+                data-i18n-alt="treeAlt">
+
+            <div class="card-content">
+
+                <h3 data-i18n="project1Title">Посади дерево</h3>
+
+                <p data-i18n="project1Text">
+                    Организуем акции по посадке деревьев
+                    и восстановлению зелёных территорий.
+                </p>
+
+                <a href="#join" class="btn" data-i18n="projectButton">
+                    Участвовать
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="card">
+
+            <img
+                src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=800"
+                alt="Переработка отходов"
+                data-i18n-alt="recycleAlt">
+
+            <div class="card-content">
+
+                <h3 data-i18n="project2Title">Чистая планета</h3>
+
+                <p data-i18n="project2Text">
+                    Проводим уборки парков, улиц
+                    и природных территорий.
+                </p>
+
+                <a href="#join" class="btn" data-i18n="projectButton">
+                    Участвовать
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="card">
+
+            <img
+                src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=800"
+                alt="Экологическое образование"
+                data-i18n-alt="educationAlt">
+
+            <div class="card-content">
+
+                <h3 data-i18n="project3Title">Эко-образование</h3>
+
+                <p data-i18n="project3Text">
+                    Развиваем экологическое мышление
+                    через тренинги и образовательные акции.
+                </p>
+
+                <a href="#join" class="btn" data-i18n="projectButton">
+                    Участвовать
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- JOIN -->
+
+<section class="join" id="join">
+
+    <p data-i18n="joinText">
+        Оставь заявку и присоединяйся
+        к нашему экологическому сообществу.
+    </p>
+
+    <form id="joinForm">
+
+        <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Твоё имя"
+            data-i18n-placeholder="namePlaceholder"
+            autocomplete="name"
+            required>
+
+        <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Твой Email"
+            data-i18n-placeholder="emailPlaceholder"
+            autocomplete="email"
+            required>
+
+        <button type="submit" class="btn" data-i18n="submitButton">
+            Отправить заявку
+        </button>
+
+        <div id="message" aria-live="polite"></div>
+
+    </form>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h3>🌱 EcoLeaders</h3>
+
+    <p data-i18n="footerText">
+        Вместе создаём зелёное будущее!
+    </p>
+
+    <p data-i18n="copyright">
+        © 2026 EcoLeaders. Все права защищены.
+    </p>
+
+</footer>
+
+
+<!-- SETTINGS MODAL -->
+
+<div class="settings-overlay" id="settingsOverlay">
+
+    <div class="settings-modal">
+
+        <div class="settings-header">
+
+            <h2 data-i18n="settingsTitle">⚙ Настройки сайта</h2>
+
+            <button id="closeSettings" type="button">✕</button>
+
+        </div>
+
+        <div class="settings-content">
+
+            <div class="setting-item">
+
+                <div>
+                    <h3 data-i18n="languageTitle">🌐 Язык</h3>
+                    <p data-i18n="languageDescription">Выбери язык сайта</p>
+                </div>
+
+                <select id="settingsLanguage">
+                    <option value="ru">Русский</option>
+                    <option value="en">English</option>
+                    <option value="uz">O‘zbekcha</option>
+                </select>
+
+            </div>
+
+
+            <div class="setting-item">
+
+                <div>
+                    <h3 data-i18n="themeTitle">🌙 Тема оформления</h3>
+                    <p data-i18n="themeDescription">Светлая или тёмная тема</p>
+                </div>
+
+                <select id="settingsTheme">
+                    <option value="light" data-i18n="lightTheme">Светлая</option>
+                    <option value="dark" data-i18n="darkTheme">Тёмная</option>
+                </select>
+
+            </div>
+
+
+            <div class="setting-item">
+
+                <div>
+                    <h3 data-i18n="animationsTitle">✨ Анимации</h3>
+                    <p data-i18n="animationsDescription">Эффекты и движения элементов</p>
+                </div>
+
+                <input type="checkbox" id="animationsToggle" checked>
+
+            </div>
+
+
+            <div class="setting-item">
+
+                <div>
+                    <h3 data-i18n="notificationsTitle">🔔 Уведомления</h3>
+                    <p data-i18n="notificationsDescription">Настройка уведомлений сайта</p>
+                </div>
+
+                <input type="checkbox" id="notificationsToggle">
+
+            </div>
+
+
+            <div class="setting-item">
+
+                <div>
+                    <h3 data-i18n="fontTitle">🔤 Размер текста</h3>
+                    <p data-i18n="fontDescription">Измени размер текста сайта</p>
+                </div>
+
+                <select id="fontSizeSelect">
+                    <option value="small" data-i18n="smallFont">Маленький</option>
+                    <option value="normal" data-i18n="normalFont">Обычный</option>
+                    <option value="large" data-i18n="largeFont">Большой</option>
+                </select>
+
+            </div>
+
+        </div>
+
+
+        <div class="settings-footer">
+
+            <button id="resetSettings" type="button" data-i18n="resetSettings">
+                Сбросить настройки
+            </button>
+
+            <button id="saveSettings" type="button" data-i18n="saveSettings">
+                Сохранить
+            </button>
+
+        </div>
+
+        <p id="settingsMessage" aria-live="polite"></p>
+
+    </div>
+
+</div>
+
+
+<!-- JAVASCRIPT -->
+
+<script src="script.js"></script>
+
+</body>
+</html>
